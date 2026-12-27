@@ -1,0 +1,32 @@
+Title: How Do Gasoline Cars Work?
+Organization: U.S. Department of Energy
+Department: Alternative Fuels Data Center
+Source URL: https://afdc.energy.gov/vehicles/how-do-gasoline-cars-work
+Document Type: Educational webpage
+Topic: Gasoline vehicles and internal combustion engines
+
+How Do Gasoline Cars Work?
+
+Gasoline and diesel vehicles are similar. They both use internal combustion engines. A gasoline car typically uses a spark-ignited internal combustion engine, rather than the compression-ignited systems used in diesel vehicles. In a spark-ignited system, the fuel is injected into the combustion chamber and combined with air. The air/fuel mixture is ignited by a spark from the spark plug. Although gasoline is the most common transportation fuel, there are alternative fuel options that use similar components and engine systems.
+
+Key Components of a Gasoline Car
+
+Battery: The battery provides electricity to start the engine and power vehicle electronics/accessories.
+
+Electronic control module (ECM): The ECM controls the fuel mixture, ignition timing, and emissions system; monitors the operation of the vehicle; safeguards the engine from abuse; and detects and troubleshoots problems.
+
+Exhaust system: The exhaust system channels the exhaust gases from the engine out through the tailpipe. A three-way catalyst is designed to reduce engine-out emissions within the exhaust system.
+
+Fuel filler: A nozzle from a fuel dispenser attaches to the receptacle on the vehicle to fill the tank.
+
+Fuel injection system: This system introduces fuel into the engine's combustion chambers for ignition.
+
+Fuel line: A metal tube or flexible hose (or a combination of these) transfers fuel from the tank to the engine's fuel injection system.
+
+Fuel pump: A pump that transfers fuel from the tank to the engine's fuel injection system via the fuel line.
+
+Fuel tank (gasoline): This tank stores gasoline on board the vehicle until it's needed by the engine.
+
+Internal combustion engine (spark-ignited): In this configuration, fuel is injected into either the intake manifold or the combustion chamber, where it is combined with air, and the air/fuel mixture is ignited by the spark from a spark plug.
+
+Transmission: The transmission transfers mechanical power from the engine and/or electric traction motor to drive the wheels.

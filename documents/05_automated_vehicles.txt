@@ -1,0 +1,180 @@
+TITLE: Automated Vehicle Safety
+
+ORGANIZATION: National Highway Traffic Safety Administration (NHTSA)
+
+DEPARTMENT: U.S. Department of Transportation
+
+SOURCE URL: https://www.nhtsa.gov/technology-innovation/automated-vehicles-safety
+
+DOCUMENT TYPE: Government educational webpage
+
+TOPIC: Automated vehicles, self-driving technology, driving automation levels, and vehicle safety
+
+---
+
+## Overview
+
+The continuing evolution of automotive technology aims to deliver even greater safety benefits than earlier technologies. One day, automated driving systems, which some refer to as automated vehicles, may be able to handle the whole task of driving when we don't want to or can't do it ourselves.
+
+Many vehicles on the road today have driver assistance technologies, which help to save lives and prevent injuries on our nation's roads. While some driver assistance technologies are designed to warn drivers if they are at risk of an impending crash, others are designed to take action to avoid a crash.
+
+The continuing evolution of automotive technology, including driver assistance technologies and automated driving systems, aims to deliver even greater safety benefits.
+
+## The Evolution of Vehicle Safety Technologies
+
+Automotive safety technologies have developed through several stages:
+
+### 1950–2000: Safety and Convenience Features
+
+- Cruise control
+- Seat belts
+- Antilock brakes
+
+### 2000–2010: Advanced Safety Features
+
+- Electronic stability control
+- Blind spot detection
+- Forward collision warning
+- Lane departure warning
+
+### 2010–2016: Advanced Driver Assistance Features
+
+- Rearview video systems
+- Automatic emergency braking
+- Pedestrian automatic emergency braking
+- Rear automatic emergency braking
+- Rear cross traffic alert
+- Lane centering assistance
+
+### 2016–2025: Partially Automated Safety Features
+
+- Lane keeping assistance
+- Adaptive cruise control
+- Traffic jam assistance
+
+## The Five Levels of Driving Automation
+
+Driving automation is classified into five levels beyond momentary driver assistance. Each level describes how much of the driving task a vehicle's automated system can perform and how much responsibility remains with the human driver.
+
+### Level 0: Momentary Driver Assistance
+
+The system provides momentary driving assistance, such as warnings, alerts, or emergency safety interventions, while the driver remains fully engaged and attentive.
+
+The driver is responsible for driving the vehicle. All vehicle features are assistive and do not operate the vehicle. The driver must steer, brake, and accelerate.
+
+Examples include:
+- Automatic emergency braking
+- Forward collision warning
+- Lane departure warning
+
+### Level 1: Driver Assistance
+
+The system provides continuous assistance with either acceleration and braking OR steering, while the driver remains fully engaged and attentive.
+
+The driver is responsible for driving the vehicle. When engaged, the system can perform either steering OR acceleration and braking.
+
+Examples include:
+- Adaptive cruise control
+- Lane keeping assistance
+
+### Level 2: Additional Assistance
+
+The system provides continuous assistance with both acceleration and braking AND steering, while the driver remains fully engaged and attentive.
+
+The driver is responsible for driving the vehicle. When engaged, the system can perform steering AND acceleration and braking.
+
+An example is highway pilot.
+
+### Level 3: Conditional Automation
+
+The system actively performs driving tasks while the driver remains available to take over.
+
+When engaged, the system handles all aspects of the driving task. However, the driver must be available to take over driving if requested. If the system can no longer operate and prompts the driver, the driver must be available to resume all aspects of the driving task.
+
+These technologies are not widely available on today's vehicles for consumer purchase.
+
+### Level 4: High Automation
+
+The system is fully responsible for driving tasks within limited service areas while occupants act only as passengers and do not need to be engaged.
+
+When engaged, the system handles all driving tasks. The passenger is not needed to maneuver the vehicle. The system can only operate the vehicle in limited service areas, not universally. A human driver is not needed to operate the vehicle.
+
+These technologies are not available on today's vehicles for consumer purchase.
+
+### Level 5: Full Automation
+
+The system is fully responsible for driving tasks while occupants act only as passengers and do not need to be engaged.
+
+When engaged, the system handles all driving tasks. The system can operate the vehicle universally, under all conditions and on all roadways. A human driver is not needed to operate the vehicle.
+
+These technologies are not available on today's vehicles for consumer purchase.
+
+## Benefits of Automated Vehicles
+
+### Safety
+
+Vehicle safety promises to be one of automation's biggest benefits. Higher levels of automation, referred to as automated driving systems, remove the human driver from the chain of events that can lead to a crash.
+
+While these systems are not available to consumers today, the advantages of this developing technology could be far-reaching.
+
+Active safety systems are available to consumers today. These are types of advanced driver assistance systems that provide lower levels of automation. They can assist a driver by anticipating imminent dangers and working to avoid them.
+
+Collectively, these technologies can help protect drivers and passengers, as well as bicyclists and pedestrians.
+
+## Frequently Asked Questions
+
+### When will automated driving systems or self-driving vehicles be available?
+
+Vehicles with an automated driving system, which some refer to as self-driving cars, are a future technology and are not a technology that consumers can purchase and use as fully automated vehicles today.
+
+### What are the safety benefits of automated vehicles?
+
+Automated technologies, including advanced driver assistance systems already in use and future automated driving systems, have the potential to reduce crashes, prevent injuries, and save lives.
+
+In some circumstances, automated technologies may be able to detect the threat of a crash and act faster than drivers. These technologies could support drivers and reduce human errors and the resulting crashes, injuries, and economic costs.
+
+### Are vehicles currently available for sale fully self-driving?
+
+There is no vehicle currently available for sale that is fully automated or self-driving. Every vehicle currently for sale in the United States requires the full attention of the driver at all times for safe operation.
+
+Although an increasing number of vehicles offer automated features designed to assist drivers under specific conditions, these vehicles are not fully automated.
+
+States currently permit a limited number of self-driving vehicles to conduct testing, research, and pilot programs on public streets. NHTSA monitors their safety through its Standing General Order.
+
+### How are automated vehicles tested for safety?
+
+Vehicles are tested by the companies that build them. Companies must comply with Federal Motor Vehicle Safety Standards and certify that their vehicles are free of safety risks.
+
+Many companies are testing vehicles with higher levels of automation to ensure that they operate as intended. However, more work remains to be done by developers to ensure safe operation before these vehicles are available for consumers to purchase.
+
+### Will automated vehicles be more vulnerable to hacking?
+
+Cybersecurity is a critical issue that the U.S. Department of Transportation and automotive companies are working to address for the future safe deployment of these technologies.
+
+Advanced vehicle safety technologies depend on electronics, sensors, and computing power. NHTSA focuses on cybersecurity to ensure that companies appropriately safeguard these systems so they are resilient and work as intended.
+
+### Who is liable if an automated vehicle crashes?
+
+Drivers will continue to share driving responsibilities for the foreseeable future and must remain engaged and attentive to the driving task and the road ahead when using currently available consumer technologies.
+
+Questions about liability and insurance are among the important issues policymakers are working to address before automated driving systems reach maturity and become available to the public.
+
+### Will automated vehicles help older adults and people with disabilities?
+
+Vehicles with partial and full automation could offer new mobility options to older adults and people with disabilities. These technologies may help more people live independently and connect with jobs, education, training, and other opportunities.
+
+### What is the difference between automated driving systems and self-driving vehicles?
+
+NHTSA refers to vehicles where a traditional driver would no longer be needed as automated driving systems.
+
+These vehicles have also been referred to as automated vehicles. NHTSA follows industry standards in avoiding the term self-driving to describe higher levels of automation because the term describes a vehicle's state of operation but does not necessarily explain its capabilities. It is also often falsely associated with how today's drivers need to interact with a vehicle.
+
+## NHTSA's Role in Automated Vehicle Safety
+
+NHTSA is dedicated to advancing the lifesaving potential of new vehicle technologies.
+
+The agency works to save lives on the nation's roads and highways through the safe development, testing, and deployment of new and advanced vehicle technologies.
+
+NHTSA supports the Safe System Approach, a data-driven and holistic method to roadway safety that integrates the needs of all road users. Vehicle safety technologies offer opportunities to reduce traffic deaths, injuries, and harm.
+
+In 2025, the U.S. Department of Transportation unveiled a new automated vehicle framework. This included NHTSA's release of an amendment to the agency's Standing General Order for automated driving systems and Level 2 advanced driver assistance systems, as well as domestic exemptions for NHTSA's automated vehicle exemption program.

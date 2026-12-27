@@ -1,0 +1,169 @@
+TITLE: Driver Assistance Technologies
+
+ORGANIZATION: National Highway Traffic Safety Administration (NHTSA)
+
+DEPARTMENT: U.S. Department of Transportation
+
+SOURCE URL: https://www.nhtsa.gov/vehicle-safety/driver-assistance-technologies
+
+DOCUMENT TYPE: Government educational webpage
+
+TOPIC: Vehicle safety, collision warnings, automatic braking, and driver assistance systems
+
+---
+
+## Overview
+
+Driver assistance technologies hold the potential to reduce traffic crashes and save lives. Many crashes are tied to human error. Driver assistance technologies in vehicles help protect drivers, passengers, other drivers, and pedestrians.
+
+Some driver assistance technologies are designed to warn drivers when they are at risk of an impending crash, while others take action to help avoid a crash. Drivers should review their vehicle's owner's manual to understand how its safety technologies work.
+
+## Technology Overview
+
+### Forward Collision Warning
+
+Detects a potential collision with a vehicle ahead and provides a warning to the driver.
+
+### Lane Departure Warning
+
+Monitors the vehicle's position within the driving lane and alerts the driver as the vehicle approaches or crosses lane markers.
+
+### Rear Cross Traffic Warning
+
+Warns the driver of a potential collision while reversing that may be outside the view of the backup camera.
+
+### Blind Spot Warning
+
+Warns the driver when another vehicle is in the vehicle's blind spot.
+
+### Automatic Emergency Braking
+
+Applies the brakes automatically when a forward collision is imminent. Two types of automatic emergency braking systems are dynamic brake support and crash imminent braking.
+
+### Pedestrian Automatic Emergency Braking
+
+Detects a pedestrian in front of the vehicle and automatically applies the brakes if a collision is imminent.
+
+### Rear Automatic Braking
+
+Detects a potential collision while reversing and automatically applies the brakes if a crash is imminent.
+
+### Blind Spot Intervention
+
+Applies brakes or provides steering assistance if the driver begins changing lanes when another vehicle is detected in the blind spot.
+
+### Adaptive Cruise Control
+
+Automatically adjusts the vehicle's speed to maintain a preset distance from the vehicle in front of it.
+
+### Lane Centering Assistance
+
+Provides continuous steering assistance to keep the vehicle centered in its lane.
+
+### Lane Keeping Assistance
+
+Automatically and gently steers to prevent the vehicle from departing its lane.
+
+### Automatic High Beams
+
+Automatically switches the vehicle's headlights between low and high beams based on lighting conditions and traffic.
+
+### Backup Camera
+
+Provides the driver with a view directly behind the vehicle when reversing. It is also known as a rearview video system.
+
+### Automatic Crash Notification
+
+Notifies emergency responders that a crash has occurred and provides the crash location.
+
+## Levels of Driver Assistance
+
+### Level 0: Momentary Driver Assistance
+
+The system provides momentary assistance, such as warnings, alerts, or emergency safety interventions. The driver remains fully engaged and attentive.
+
+The driver is responsible for steering, braking, and accelerating.
+
+Examples include:
+- Automatic emergency braking
+- Forward collision warning
+- Lane departure warning
+
+### Level 1: Driver Assistance
+
+The system provides continuous assistance with either acceleration and braking OR steering. The driver must remain fully engaged and attentive.
+
+Examples include:
+- Adaptive cruise control
+- Lane keeping assistance
+
+### Level 2: Additional Assistance
+
+The system provides continuous assistance with both acceleration and braking AND steering. The driver must remain fully engaged and attentive.
+
+An example is highway pilot.
+
+### Levels 3–5: Automation
+
+These levels represent more advanced driving automation. NHTSA explains that Level 3–5 technologies are not available on today's vehicles for consumer purchase, according to the page's published information.
+
+## Technologies Explained
+
+### Forward Collision Warning
+
+A forward collision warning system monitors the vehicle's speed, the speed of the vehicle ahead, and the distance between the vehicles. If the vehicle gets too close to the vehicle ahead, the system warns the driver of an impending crash.
+
+Forward collision warning systems only provide a warning. They do not take action to avoid a crash.
+
+These systems use sensors to detect slower-moving or stationary vehicles. When the distance between vehicles becomes short enough that a crash is imminent, the system alerts the driver so they can apply the brakes or take evasive action, such as steering.
+
+Vehicles may provide audible alerts, visual displays, or other warning signals.
+
+### Lane Departure Warning
+
+A lane departure warning system monitors lane markings and alerts the driver when it detects that the vehicle is drifting out of its lane.
+
+The system uses a camera to detect when the vehicle is veering out of its lane. An audio, visual, or other alert warns the driver so they can steer the vehicle back into the lane.
+
+This technology can help prevent crashes involving vehicles in adjacent lanes and road departure incidents.
+
+### Blind Spot Warning
+
+Blind spot warning systems alert drivers with an audio or visual warning if there are vehicles in adjacent lanes that the driver may not see when changing lanes.
+
+### Automatic Emergency Braking
+
+Automatic emergency braking systems apply the vehicle's brakes automatically to avoid or reduce the severity of an impending forward crash.
+
+Dynamic brake support supplements the driver's braking when the driver applies insufficient braking to avoid a crash. Crash imminent braking automatically applies the vehicle's brakes when the driver does not brake despite an impending collision.
+
+These systems can help avoid crashes or reduce their severity.
+
+### Pedestrian Automatic Emergency Braking
+
+A pedestrian automatic emergency braking system uses forward sensors to detect a pedestrian in the vehicle's path. The system automatically applies the brakes if the driver has not acted to avoid a crash.
+
+### Rear Automatic Braking
+
+Rear automatic braking uses sensors, such as parking sensors and backup cameras, to detect objects behind the vehicle. If the system detects a potential collision while reversing, it automatically applies the brakes if a crash is imminent.
+
+### Blind Spot Intervention
+
+Blind spot intervention helps prevent collisions with vehicles in the driver's blind spot. If the driver ignores a warning and begins changing lanes while another vehicle is detected, the system can apply light braking pressure or provide steering input to guide the vehicle back into its original lane.
+
+The system monitors the blind spot using rear-facing cameras or proximity sensors.
+
+### Adaptive Cruise Control
+
+Adaptive cruise control automatically adjusts the vehicle's speed to maintain a preset distance from the vehicle in front of it.
+
+### Lane Centering Assistance
+
+Lane centering assistance uses a camera-based vision system to monitor the vehicle's lane position and continuously apply steering inputs to keep the vehicle centered.
+
+### Lane Keeping Assistance
+
+Lane keeping assistance helps prevent the vehicle from unintentionally drifting out of its lane. The system uses information from lane departure warning sensors to determine whether the vehicle is about to leave its lane.
+
+If necessary, the system corrects the vehicle's direction through steering, braking, or acceleration.
+
